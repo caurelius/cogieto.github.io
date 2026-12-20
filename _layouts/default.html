@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<style>
+  body { max-width: 40rem; margin: 3rem auto; padding: 0 1rem; font: 18px/1.6 Georgia, serif; color: #222; }
+  a { color: inherit; }
+  header a { text-decoration: none; font-weight: bold; }
+  ul { list-style: none; padding: 0; }
+  time { color: #888; margin-right: 1rem; }
+</style>
+</head>
+<body>
+<header><a href="{{ '/' | relative_url }}">{{ site.title }}</a></header>
+<main>
+{% if page.date %}<h1>{{ page.title }}</h1><time>{{ page.date | date: "%B %-d, %Y" }}</time>{% endif %}
+{{ content }}
+</main>
+</body>
+</html>
