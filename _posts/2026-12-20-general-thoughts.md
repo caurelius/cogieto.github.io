@@ -17,7 +17,7 @@ I do not wish to conflate economic value with someone’s total value. Parents a
 
 ### Freedom
 
-As AI continues to improve it is very possible that the mass corpus of intelligence tools and online data will prevent any essence of privacy from existing. This means the aforementioned oligarchic state, could remain in complete authoritarian power with ease. We should expect this. I have no fear of being ruled by a greater being, i.e. a truly intelligent AI working on its own behalf, but if I were controlled by a mere man, I would rather die. A life without liberty is not a life at all. 
+As AI continues to improve it is very possible that the mass corpus of intelligence tools and online data will prevent any essence of privacy from existing. This means the aforementioned oligarchic state, could remain in complete authoritarian power with ease. We should expect this. To be controlled by a mere man, who is only in a position of power due to their complete lack of humane ideals, is not a life I want to live. A life without liberty is not a life at all. 
 
 ### Morals
 
